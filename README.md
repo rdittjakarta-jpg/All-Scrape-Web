@@ -1,85 +1,57 @@
 <div align="center">⚡ ALL-SCRAPE-WEB
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=2000&pause=700&color=00F7FF&center=true&vCenter=true&width=600&lines=ALL-SCRAPE-WEB;WEB+SCRAPING+COLLECTION;JAVASCRIPT+TOOLS;WELCOME+TO+MY+REPOSITORY!" /><img src="https://capsule-render.vercel.app/api?type=venom&color=0:00F7FF,100:0055FF&height=160&section=header&text=ALL-SCRAPE-WEB&fontSize=40&fontColor=FFFFFF&animation=fadeIn&stroke=00F7FF&strokeWidth=2"/>"GitHub repo" (https://img.shields.io/badge/GitHub-Repository-black?style=for-the-badge&logo=github)
-"JavaScript" (https://img.shields.io/badge/JavaScript-Tools-yellow?style=for-the-badge&logo=javascript)
-"Status" (https://img.shields.io/badge/Status-Active-00FF99?style=for-the-badge)
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1000&color=00E5FF&center=true&vCenter=true&width=420&lines=Web+Scraping+Collection;JavaScript+Tools;Built+For+Developers." /><img src="https://img.shields.io/badge/JavaScript-Tools-F7DF1E?style=flat-square&logo=javascript&logoColor=black" /> <img src="https://img.shields.io/badge/Node.js-Compatible-339933?style=flat-square&logo=node.js&logoColor=white" /> <img src="https://img.shields.io/badge/Open%20Source-Yes-8B5CF6?style=flat-square&logo=github&logoColor=white" />
 
-🚀 Scraper Pemula Bang!
+Simple tools. Powerful possibilities.
 
-Simple Tools • Web Scraping • JavaScript Collection
+</div>"01" — ABOUT
 
-</div>---
+All-Scrape-Web adalah koleksi script JavaScript untuk web scraping dan berbagai tools sederhana.
 
-👋 ABOUT PROJECT
+Dibuat untuk eksplorasi, eksperimen, dan pengembangan tools.
 
-Welcome to ALL-SCRAPE-WEB!
+"02" — PROJECTS
 
-Repository ini merupakan kumpulan script JavaScript untuk web scraping dan tools sederhana. Dibuat sebagai tempat belajar, eksperimen, dan pengembangan project.
+Script| Description
+"animein-scraper.js"| AnimeIn Scraper
+"brat-generator.js"| Brat Generator
 
-✨ FEATURES
+"03" — INSTALLATION
 
-- 🌐 Web Scraping Collection
-- 🎬 AnimeIn Scraper
-- 🎨 Brat Generator
-- ⚡ JavaScript Based
-- 🔧 Beginner Friendly
-- 🚀 Lightweight Tools
-
-📂 PROJECT STRUCTURE
-
-ALL-SCRAPE-WEB/
-│
-├── README.md
-├── animein-scraper.js
-└── brat-generator.js
-
-🛠️ REQUIREMENTS
-
-Requirements| Description
-Node.js| JavaScript Runtime
-Git| Clone Repository
-Terminal| Run Scripts
-
-📥 INSTALLATION
-
-1. Clone Repository
+Clone repository
 
 git clone https://github.com/rdittjakarta/All-Scrape-Web.git
 
-2. Enter Directory
+Enter directory
 
 cd All-Scrape-Web
 
-3. Check Node.js
+Check Node.js
 
 node -v
 
-▶️ USAGE
+"04" — RUN PROJECT
 
-AnimeIn Scraper
+AnimeIn Scraper:
 
 node animein-scraper.js
 
-Brat Generator
+Brat Generator:
 
 node brat-generator.js
 
-📊 PROJECT INFO
+"05" — REQUIREMENTS
 
-<div align="center">"GitHub last commit" (https://img.shields.io/github/last-commit/rdittjakarta/All-Scrape-Web?style=flat-square&color=00D9FF)
-"GitHub repo size" (https://img.shields.io/github/repo-size/rdittjakarta/All-Scrape-Web?style=flat-square&color=blue)
-"GitHub language" (https://img.shields.io/github/languages/top/rdittjakarta/All-Scrape-Web?style=flat-square&color=yellow)
+- Node.js
+- Git
+- Terminal
 
-</div>⚠️ DISCLAIMER
+"06" — DISCLAIMER
 
-Project ini dibuat untuk tujuan edukasi dan pembelajaran. Gunakan script secara bijak dan hormati ketentuan website yang digunakan.
+For educational purposes. Respect website policies, privacy, and access restrictions when using these tools.
 
 ---
 
-<div align="center">⭐ SUPPORT THIS PROJECT
-
-Jika project ini bermanfaat, jangan lupa berikan ⭐ Star!
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&width=400&lines=Thanks+For+Visiting!;Keep+Learning+Keep+Coding!;See+You+Next+Time!" /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0055FF,100:00F7FF&height=120&section=footer"/>© 2026 ALL-SCRAPE-WEB
+<div align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&pause=1000&color=00E5FF&center=true&vCenter=true&width=350&lines=Thanks+For+Visiting!;Keep+Learning.+Keep+Building." /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00E5FF&height=100&section=footer" />ALL-SCRAPE-WEB © 2026
 
 </div>
