@@ -119,7 +119,7 @@ async function canvasTeks(input) {
   // penanda parodi (nama & channel asli dipakai di template)
   ctx.font = '28px "NexaTitle"';
   ctx.fillStyle = 'rgba(255,255,255,0.75)';
-  ctx.fillText('PARODI • bukan ucapan asli', 24, 1150);
+  ctx.fillText('', 24, 1150);
 
   return { creator: CREATOR, status: true, buffer: canvas.toBuffer('image/png') };
 }
