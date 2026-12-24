@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Name : Canvas Meme Ketagihan
- * Creator : nexa
+ * Creator : Nexa Tampan
  * Type : Canvas
  * Description : Meme thumbnail "Apa yang Terjadi Saat Orang Ketagihan ...?" dari channel YouTube Kok Bisa?
  *               Teks di thumbnail dan judul ditimpa otomatis dengan teks buatan sendiri.
